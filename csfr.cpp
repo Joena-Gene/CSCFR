@@ -1038,5 +1038,3 @@ int main() {
     return 0;
 }
 
-//g++ csfr.cpp -o csfr
-//.\csfr.exe
